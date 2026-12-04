@@ -1,10 +1,10 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { bucketSections } from "@/lib/content"
+import type { bucketSections as serverBucketSections } from "@/lib/content"
 import { StatusMark } from "@/components/site/status-mark"
 
-export function BucketLedger() {
+export function BucketLedger({ bucketSections }: { bucketSections: typeof serverBucketSections }) {
   const [openSections, setOpenSections] = useState<string[]>(["places"])
   const [ready, setReady] = useState(false)
 

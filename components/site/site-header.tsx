@@ -3,9 +3,7 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { useEffect, useState } from "react"
-import { navItems } from "@/lib/content"
-
-export function SiteHeader() {
+export function SiteHeader({ navItems }: { navItems: { label: string; href: string }[] }) {
   const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
   const [condensed, setCondensed] = useState(false)

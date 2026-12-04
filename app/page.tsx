@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import { notes, siteUpdated } from "@/lib/content"
+import { siteUpdated } from "@/lib/content"
 import { StatusMark } from "@/components/site/status-mark"
 import { PhotoGallery } from "@/components/site/photo-gallery"
 
@@ -12,8 +12,6 @@ const moments = [
 ]
 
 export default function HomePage() {
-  const recentNote = notes[0]
-
   return (
     <main id="content">
       <section className="home-hero" aria-labelledby="home-title">
@@ -66,11 +64,10 @@ export default function HomePage() {
 
         <section className="home-doors section-space" aria-label="Recent note and current fixation">
           <article className="recent-note-door">
-            <div className="module-label"><span>04</span> Recent note</div>
-            <p className="meta-line">{new Date(`${recentNote.date}T12:00:00`).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" })} <span>/</span> {recentNote.category} <span>/</span> {recentNote.readTime} min read</p>
-            <h2><Link href={`/notes/${recentNote.slug}`}>{recentNote.title}</Link></h2>
-            <p className="door-copy">I used to think patience was something other people were born with. It turns out to be closer to a habit of attention, and habits can be built.</p>
-            <Link className="text-link" href={`/notes/${recentNote.slug}`}>Read the note <span aria-hidden="true">↗</span></Link>
+            <div className="module-label"><span>04</span> Notes to Self</div>
+            <h2><Link href="/notes">A few things worth keeping.</Link></h2>
+            <p className="door-copy">A private archive of things I want to remember, argue with, or simply put down in words.</p>
+            <Link className="text-link" href="/notes">Open the archive <span aria-hidden="true">↗</span></Link>
           </article>
           <Link className="fixation-door" href="/things#old-aircraft-manuals">
             <div className="module-label"><span>05</span> Current fixation</div>

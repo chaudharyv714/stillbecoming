@@ -1,3 +1,5 @@
+import "server-only"
+
 export type NoteCategory = "Reflection" | "Lesson" | "Observation" | "Experience" | "Essay"
 export type BucketStatus = "To Do" | "In Progress" | "Experienced"
 
@@ -162,7 +164,7 @@ export const interests = [
     since: "2021",
     current: "Weekend routes through the Western Ghats",
     featured: true,
-    related: ["Three days, one tank of fuel", "Kochi to Munnar at dawn"],
+    related: ["Kochi to Munnar at dawn"],
   },
   {
     slug: "aviation",
@@ -176,7 +178,7 @@ export const interests = [
     since: "2014",
     current: "Old aircraft manuals and the language they use",
     featured: false,
-    related: ["Engineering as a way of paying attention", "The Uniform"],
+    related: ["The Uniform"],
   },
   {
     slug: "building-things",
@@ -190,7 +192,7 @@ export const interests = [
     since: "2011",
     current: "Making the small things work before making them beautiful",
     featured: false,
-    related: ["Engineering as a way of paying attention"],
+    related: [],
   },
   {
     slug: "travel-photography",
@@ -204,7 +206,7 @@ export const interests = [
     since: "2017",
     current: "A small camera and slower mornings",
     featured: false,
-    related: ["Why I keep a travel notebook", "Three days, one tank of fuel"],
+    related: [],
   },
   {
     slug: "old-aircraft-manuals",
@@ -218,7 +220,7 @@ export const interests = [
     since: "Always, more or less",
     current: "A stack of well-used maintenance books",
     featured: false,
-    related: ["What a checklist taught me about people"],
+    related: [],
   },
 ]
 

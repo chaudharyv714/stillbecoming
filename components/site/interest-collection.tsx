@@ -2,12 +2,12 @@
 
 import Image from "next/image"
 import { useCallback, useEffect, useMemo, useRef, useState } from "react"
-import { interests } from "@/lib/content"
+import type { interests as serverInterests } from "@/lib/content"
 
-type Interest = (typeof interests)[number]
+type Interest = (typeof serverInterests)[number]
 
-export function InterestCollection() {
-  const categories = useMemo(() => ["All", ...Array.from(new Set(interests.map((interest) => interest.category)))], [])
+export function InterestCollection({ interests }: { interests: Interest[] }) {
+  const categories = useMemo(() => ["All", ...Array.from(new Set(interests.map((interest) => interest.category)))], [interests])
   const [category, setCategory] = useState("All")
   const [openInterest, setOpenInterest] = useState<string | null>(null)
   const closeButtonRef = useRef<HTMLButtonElement>(null)
@@ -88,7 +88,7 @@ export function InterestCollection() {
         <article className="interest-detail">
           <button type="button" className="detail-close" ref={closeButtonRef} onClick={closeEntry}><span aria-hidden="true">←</span> Back to the collection</button>
           <div className="detail-image"><Image src={expanded.image} alt={expanded.alt} fill sizes="(max-width: 700px) 100vw, 800px" /></div>
-          <div className="detail-body"><p className="eyebrow">{expanded.category}</p><h2 id="interest-dialog-title">{expanded.title}</h2><p className="detail-dek">{expanded.short}</p><p>{expanded.body}</p><dl className="feature-facts"><div><dt>Since</dt><dd>{expanded.since}</dd></div><div><dt>Currently</dt><dd>{expanded.current}</dd></div></dl><div className="related-links"><span className="eyebrow">Related</span>{expanded.related.slice(0, 2).map((item) => <span className="related-pill" key={item}>{item}</span>)}</div></div>
+          <div className="detail-body"><p className="eyebrow">{expanded.category}</p><h2 id="interest-dialog-title">{expanded.title}</h2><p className="detail-dek">{expanded.short}</p><p>{expanded.body}</p><dl className="feature-facts"><div><dt>Since</dt><dd>{expanded.since}</dd></div><div><dt>Currently</dt><dd>{expanded.current}</dd></div></dl>{expanded.related.length > 0 && <div className="related-links"><span className="eyebrow">Related</span>{expanded.related.slice(0, 2).map((item) => <span className="related-pill" key={item}>{item}</span>)}</div>}</div>
         </article>
       </div>}
     </>

@@ -3,18 +3,19 @@
 import Image from "next/image"
 import Link from "next/link"
 import { useEffect, useMemo, useState } from "react"
-import { notes, type NoteCategory } from "@/lib/content"
+import type { notes as serverNotes } from "@/lib/content"
 
-const categories = ["All", ...Array.from(new Set(notes.map((note) => note.category)))]
-const years = Array.from(new Set(notes.map((note) => note.date.slice(0, 4)))).sort((a, b) => b.localeCompare(a))
-const pinnedNote = notes.find((note) => note.pinned) ?? notes[0]
-const archiveNotes = notes.filter((note) => note.slug !== pinnedNote.slug)
+type ArchiveNote = Omit<(typeof serverNotes)[number], "body">
 
 function formatDate(date: string) {
   return new Date(`${date}T12:00:00`).toLocaleDateString("en-GB", { day: "2-digit", month: "short" })
 }
 
-export function NotesArchive() {
+export function NotesArchive({ notes }: { notes: ArchiveNote[] }) {
+  const categories = useMemo(() => ["All", ...Array.from(new Set(notes.map((note) => note.category)))], [notes])
+  const years = useMemo(() => Array.from(new Set(notes.map((note) => note.date.slice(0, 4)))).sort((a, b) => b.localeCompare(a)), [notes])
+  const pinnedNote = notes.find((note) => note.pinned) ?? notes[0]
+  const archiveNotes = useMemo(() => notes.filter((note) => note.slug !== pinnedNote.slug), [notes, pinnedNote.slug])
   const [category, setCategory] = useState("All")
   const [year, setYear] = useState("All")
   const [visibleCount, setVisibleCount] = useState(4)
@@ -28,9 +29,9 @@ export function NotesArchive() {
       if (match) setCategory(match)
     }
     if (selectedYear && years.includes(selectedYear)) setYear(selectedYear)
-  }, [])
+  }, [categories, years])
 
-  const filtered = useMemo(() => archiveNotes.filter((note) => (category === "All" || note.category === category) && (year === "All" || note.date.startsWith(year))), [category, year])
+  const filtered = useMemo(() => archiveNotes.filter((note) => (category === "All" || note.category === category) && (year === "All" || note.date.startsWith(year))), [archiveNotes, category, year])
   const shown = filtered.slice(0, visibleCount)
   const grouped = years.map((itemYear) => ({ year: itemYear, items: shown.filter((note) => note.date.startsWith(itemYear)) })).filter((group) => group.items.length > 0)
 

@@ -4,22 +4,17 @@ import { notFound } from "next/navigation"
 import type { Metadata } from "next"
 import { ReadingProgress } from "@/components/site/reading-progress"
 import { notes } from "@/lib/content"
+import { hasNotesAccess } from "@/lib/notes-access"
+import { NotesGate } from "@/components/site/notes-gate"
 
-export function generateStaticParams() {
-  return notes.map((note) => ({ slug: note.slug }))
-}
-
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params
-  const note = notes.find((entry) => entry.slug === slug)
-  return { title: note?.title ?? "Note", description: note?.dek ?? note?.excerpt }
-}
+export const metadata: Metadata = { title: "Notes to Self", robots: { index: false, follow: false } }
 
 function formatDate(date: string) {
   return new Date(`${date}T12:00:00`).toLocaleDateString("en-GB", { day: "2-digit", month: "long", year: "numeric" })
 }
 
 export default async function NoteArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  if (!(await hasNotesAccess())) return <NotesGate />
   const { slug } = await params
   const index = notes.findIndex((entry) => entry.slug === slug)
   const note = notes[index]

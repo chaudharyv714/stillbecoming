@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next"
 import "./globals.css"
 import { SiteHeader } from "@/components/site/site-header"
 import { SiteFooter } from "@/components/site/site-footer"
+import { navItems } from "@/lib/content"
 
 export const metadata: Metadata = {
   title: {
@@ -39,7 +40,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <a className="skip-link" href="#content">Skip to content</a>
         <div id="top" />
-        <SiteHeader />
+        <SiteHeader navItems={navItems} />
         {children}
         <SiteFooter />
       </body>
