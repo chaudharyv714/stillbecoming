@@ -222,6 +222,20 @@ export const interests = [
     featured: false,
     related: [],
   },
+  {
+    slug: "the-upcoming-ride",
+    title: "The Solo Bike Ride",
+    category: "Other fascinations",
+    size: "small",
+    image: "/images/bike-poster.jpg",
+    alt: "A poster of me and the bike",
+    short: "14 days, one motorcycle, a long stretch of coastline, the Western Ghats, and no fixed plans.",
+    body: "A 14-day road trip during my leave. Starting from Cochin, I'll head north towards Goa, taking the coastal roads, chasing sunsets and stopping wherever the road feels worth stopping for. The return will be on the other side of the Western Ghats, through winding mountain roads, forests and little towns. A few days in Bangalore in between, before heading back to Cochin to end it all with a lazy weekend. No elaborate itinerary, no rush to get anywhere. Just me, the V-Strom and 14 days of finding out what lies around the next bend.",
+    since: "December 2026",
+    current: "Planning the route, packing the bags and looking forward to the open road.",
+    featured: false,
+    related: [],
+  },
 ]
 
 export const curiosities = [
@@ -238,48 +252,62 @@ export const storyChapters = [
   {
     id: "beginnings",
     number: "01",
-    title: "Beginnings",
-    intro: "Origins, a hometown, and the small formative things that quietly decided a great deal.",
-    image: "/images/story-panorama.png",
-    alt: "A quiet coastal neighborhood near the Arabian Sea at dawn",
-    caption: "A quiet morning along the coast.",
+    title: "The Beginnings",
+    intro: "Faridabad, the formative years, and the people who made the journey possible.",
+    image: "/images/faridabad.jpg",
+    alt: "The streets and neighbourhoods of Faridabad",
+    caption: "Where it all began.",
     layout: "chapter-a",
-    body: "I grew up surrounded by familiar streets and people who knew my family before they knew me. I did not understand how much those ordinary details mattered until I had been away long enough to miss them. The first pieces of my story were not dramatic. They were small habits, long conversations, and the feeling that there was always something worth learning just beyond the edge of what I knew.",
+    body: "I spent my formative years in Faridabad. Coming from those dirt-filled roads to where I stand today hasn't been an easy journey. But perhaps it was never as difficult as it seemed. The grit was there, and so was my parents' support, both seemingly without bounds. Looking back, I realise that much of what I am today was built during those early years, even before I knew what I was working towards."
   },
   {
     id: "making",
     number: "02",
-    title: "Making",
-    intro: "Engineering, NIT Calicut, and learning to build things before understanding why they worked.",
-    image: "/images/workbench.png",
+    title: "The Making",
+    intro: "School days in Faridabad, four years at NIT Calicut, and slowly finding my own way.",
+    image: "/images/street-cricket.png",
     alt: "A workbench with tools and an open notebook",
-    caption: "The first version is rarely the last.",
+    caption: "The years that quietly shaped me.",
     layout: "chapter-b",
-    body: "Engineering gave me a practical way to stay curious. At NIT Calicut, I learned that the first attempt was often less an answer than a useful question. There were late evenings, sketches that made sense only to the person who drew them, and the quiet satisfaction of a prototype that finally held together. I carried that way of looking into the next chapter: be patient with the process, and pay attention to the small things that are not working yet.",
+    body: "Days in Faridabad, walks along familiar streets, and morning cricket matches before the board exams. Then came four years at NIT Calicut, perhaps the biggest formative phase of my life. Living away from home, figuring things out, making mistakes and slowly finding my own way. Those years were about much more than engineering. They taught me independence, friendships, and a little about navigating life on my own."
   },
   {
     id: "the-uniform",
     number: "03",
     title: "The Uniform",
-    intro: "My journey into the Indian Navy: aviation, service, transitions and what they taught me.",
+    intro: "Corporate life in Ahmedabad, the Gujju years, and eventually finding my way into the Indian Navy.",
     image: "/images/aviation.png",
     alt: "An aircraft waiting in a quiet hangar",
-    caption: "A familiar kind of quiet before the work begins.",
+    caption: "A different kind of beginning.",
     layout: "chapter-c",
-    body: "The uniform changed the shape of my days. It brought responsibility, a new vocabulary, and a deeper respect for work that has to be done well even when nobody is watching. I found myself among people who took preparation seriously and understood that confidence was built by paying attention. Aviation made the lessons tangible: every small decision belonged to a larger whole, and the people around you mattered more than any one person could admit.",
+    body: "A stint in corporate life in Ahmedabad, living the Gujju life, before eventually trading it for the uniform. Then came Navy training, an attempt at building a tougher version of myself. Pushed beyond limits, broken, rebuilt, and then broken again. I had two significant falls here. Not one, but twice. But as they say, आदमी या तो जीतता है या सीखता है. I suppose I came away with plenty to learn. The journey continues, just in a slightly different direction than I had first imagined."
   },
   {
     id: "the-roads",
     number: "04",
     title: "The Roads",
-    intro: "Motorcycles, solo travel, and the journeys that taught me the most.",
-    image: "/images/mountain-ride.png",
+    intro: "Understanding life, making peace with its chapters, and learning to write my own story.",
+    image: "/images/yolo.jpg",
     alt: "A motorcycle moving through a mountain pass",
-    caption: "The road before the sun was up.",
+    caption: "Every road has something to teach.",
     layout: "chapter-d",
-    body: "The roads gave me a different kind of education. Travel made the familiar feel newly visible: a cup of tea after rain, a wrong turn that became the best part of a day, a long stretch of quiet where no answer was needed. I started travelling with fewer plans and better questions. There are still places I have not been and stories I have not learned to tell. That is part of what keeps me going.",
+    body: "I've slowly begun to understand life as a book I'm writing myself. Flying, the Navy, the falls, the little victories — each is an individual chapter. One chapter doesn't necessarily define or affect the other. And not every chapter needs to be of equal length. Some deserve pages, some deserve paragraphs, and some are best kept as short as possible. I'm learning to make the most of the good ones and keep the bad ones as short as I can. After all, the book is still being written."
   },
+
+  {
+    id: "fascinations",
+    number: "05",
+    title: "Fascinations",
+    intro: "An ever-growing list of things I want to see, do, experience and perhaps get into trouble with.",
+    image: "/images/fascinations.jpeg",
+    alt: "An adventurous landscape with mountains, ocean and open skies",
+    caption: "There is too much of the world left to explore.",
+    layout: "chapter-e",
+    body: "The list is very long. I want to experience everything, each and everything. I'll not be 26 again, and I don't intend to let these years pass me by. Everything that challenges me, pushes me to my limits and makes me feel alive is worth exploring. My bones have perhaps never been better equipped to heal and regenerate than they are now. I want to climb mountains, swim oceans, surf in deserts, ride unfamiliar roads and find myself in places I haven't even imagined yet. There is simply too much to experience and too little time to keep postponing it. So, while I can, I want to do it all."
+  },
+
 ]
+
 
 export const bucketSections = [
   {
@@ -288,9 +316,9 @@ export const bucketSections = [
     title: "Places to visit",
     intro: "Places I want to stand in, not just photograph.",
     items: [
-      { title: "Ladakh", meta: "Summer", status: "To Do" as BucketStatus },
-      { title: "Spiti Valley", meta: "Planning", status: "In Progress" as BucketStatus },
-      { title: "Lakshadweep", meta: "Someday", status: "To Do" as BucketStatus },
+      { title: "Ladakh", meta: "Summer", status: "In Progress" as BucketStatus },
+      { title: "Gaumukh Glacier", meta: "Planning", status: "To Do" as BucketStatus },
+      { title: "Andaman", meta: "Someday", status: "To Do" as BucketStatus },
       { title: "Northern Norway", meta: "Winter", status: "To Do" as BucketStatus },
     ],
   },
@@ -301,9 +329,7 @@ export const bucketSections = [
     intro: "Routes that deserve more than a weekend.",
     items: [
       { title: "The Western Ghats, end to end", meta: "Next year", status: "In Progress" as BucketStatus },
-      { title: "Kanyakumari to Kashmir", meta: "Long-term", status: "To Do" as BucketStatus },
-      { title: "The Konkan coast", meta: "Monsoon", status: "To Do" as BucketStatus },
-      { title: "A coast-to-coast train journey", meta: "Someday", status: "To Do" as BucketStatus },
+      { title: "Pan India in trunk of a car", meta: "Long-term", status: "To Do" as BucketStatus },
     ],
   },
   {
@@ -312,9 +338,9 @@ export const bucketSections = [
     title: "Experiences to pursue",
     intro: "Small and large things I want to make time for.",
     items: [
-      { title: "Watch the first light from a mountain pass", meta: "When the road is right", status: "To Do" as BucketStatus },
-      { title: "Take a long-distance train without a tight itinerary", meta: "Someday", status: "In Progress" as BucketStatus },
-      { title: "Spend a week with no photographs", meta: "A different kind of record", status: "To Do" as BucketStatus },
+      { title: "Maut ka Kua", meta: "When the speed is right", status: "To Do" as BucketStatus },
+      { title: "Bunjee", meta: "take that one leap of faith", status: "To Do" as BucketStatus },
+      { title: "Spend a week without network", meta: "A different kind of record", status: "To Do" as BucketStatus },
     ],
   },
   {
@@ -323,9 +349,9 @@ export const bucketSections = [
     title: "Skills to acquire",
     intro: "Things worth learning slowly and properly.",
     items: [
-      { title: "Learn to sail", meta: "A new kind of weather", status: "To Do" as BucketStatus },
+      { title: "Learn to convince", meta: "A new soft skill", status: "In Progress" as BucketStatus },
       { title: "Get better at film photography", meta: "One roll at a time", status: "In Progress" as BucketStatus },
-      { title: "Speak Malayalam with more confidence", meta: "Everyday practice", status: "In Progress" as BucketStatus },
+      { title: "Learn Malayalam", meta: "Rule of the land", status: "In Progress" as BucketStatus },
     ],
   },
   {
@@ -334,7 +360,7 @@ export const bucketSections = [
     title: "Adventures to experience",
     intro: "A little more outside the usual shape of a day.",
     items: [
-      { title: "Camp beneath a clear desert sky", meta: "With good company", status: "To Do" as BucketStatus },
+      { title: "Camp beneath a clear sky on a snow mountain", meta: "With good company", status: "To Do" as BucketStatus },
       { title: "Take the motorcycle on a ferry", meta: "Somewhere new", status: "To Do" as BucketStatus },
     ],
   },
@@ -344,14 +370,17 @@ export const bucketSections = [
     title: "Long-term ambitions",
     intro: "Ideas that can take the time they need.",
     items: [
-      { title: "Write the story properly", meta: "A little at a time", status: "In Progress" as BucketStatus },
+      { title: "Write the story of my life properly", meta: "A little at a time", status: "In Progress" as BucketStatus },
       { title: "Build a life with more roads and more time to write", meta: "Keep making room", status: "To Do" as BucketStatus },
     ],
   },
 ]
 
 export const experiencedItems = [
+  { title: "A first long ride", date: "Jun 2026", description: "Slower than I expected, and louder inside my own head.", image: "/images/home-hero.png", link: "/notes/on-learning-to-be-slow", linkLabel: "Read the note" },
+  { title: "Ride to Alma Mater", date: "Jul 2026", description: "Sweeter and I expected", image: "/images/ns200.jpg", link: "/notes/on-learning-to-be-slow", linkLabel: "Read the note" },
+  { title: "Cricket on Black Sands", date: "Aug 2026", description: "A raw stick and a Tennis Ball", image: "/images/cricket.png", link: "/notes/on-learning-to-be-slow", linkLabel: "Read the note" },
+  { title: "Varkala in the monsoon", date: "Sep 2026", description: "Rain, fog and a tank that lasted longer than my nerves.", image: "/images/coastal-moment.png", link: "/notes/quiet-harbour", linkLabel: "Read the note" },
+  { title: "Some Hills In Kochi", date: "Sep 2026", description: "Rain, fog and a tank that lasted longer than my nerves.", image: "/images/air.jpg", link: "/notes/quiet-harbour", linkLabel: "Read the note" },
   { title: "Kochi to Munnar at dawn", date: "Oct 2026", description: "The first time the road felt like it belonged to me.", image: "/images/mountain-ride.png", link: "/notes/three-days-one-tank", linkLabel: "Read the note" },
-  { title: "A first night ride", date: "Aug 2026", description: "Slower than I expected, and louder inside my own head.", image: "/images/home-hero.png", link: "/notes/on-learning-to-be-slow", linkLabel: "Read the note" },
-  { title: "Wayanad in the monsoon", date: "Jun 2026", description: "Rain, fog and a tank that lasted longer than my nerves.", image: "/images/coastal-moment.png", link: "/notes/quiet-harbour", linkLabel: "Read the note" },
 ]

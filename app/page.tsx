@@ -9,13 +9,15 @@ const moments = [
   { src: "/images/workbench.png", alt: "A well-used workbench and a notebook", caption: "Workbench, Sunday." },
   { src: "/images/aviation.png", alt: "An aircraft in a sunlit hangar", caption: "A quiet hour in the hangar." },
   { src: "/images/mountain-ride.png", alt: "A winding road disappearing into the mountains", caption: "Somewhere on the long way round." },
+  { src: "/images/cover.jpg", alt: "A cover picture", caption: "Between  the roads around." },
+
 ]
 
 export default function HomePage() {
   return (
     <main id="content">
       <section className="home-hero" aria-labelledby="home-title">
-        <Image className="home-hero-image" src="/images/home-hero.png" alt="A motorcycle on a quiet road through the Western Ghats at sunrise" fill priority sizes="100vw" />
+        <Image className="home-hero-image" src="/images/cover.jpg" alt="A motorcycle on a quiet road through the Western Ghats at sunrise" fill priority sizes="100vw" />
         <div className="home-hero-shade" />
         <div className="home-hero-content">
           <p className="hero-kicker">Kerala <span aria-hidden="true">/</span> Autumn 2026</p>
@@ -32,13 +34,13 @@ export default function HomePage() {
             <div className="now-intro">
               <h2>What this season<br className="desktop-break" /> looks like.</h2>
               <p className="date-stamp">Updated {siteUpdated}</p>
-              <p className="body-large">Right now I&apos;m based in Kerala, serving in the Navy, building this website at weekends and planning the next long ride. This is the short version of today.</p>
+              <p className="body-large">I'm coming of age. I'm teaching, learning, flying, and riding. While flying pays the bills, riding gives me peace and pleasure. In the time left over, I'm usually with friends, trying to bring to life one more of my many concocted stories.</p>
             </div>
             <dl className="now-list">
-              <div><dt>Building</dt><dd>This website, one chapter at a time</dd></div>
-              <div><dt>Learning</dt><dd>To make room for slower mornings</dd></div>
-              <div><dt>Riding</dt><dd>Short weekend loops while longer routes take shape</dd></div>
-              <div><dt>Reading</dt><dd><em>The Art of Noticing</em>, Rob Walker</dd></div>
+              <div><dt>Building</dt><dd>Still figuring out the road ahead</dd></div>
+              <div><dt>Learning</dt><dd>The right way of life</dd></div>
+              <div><dt>Riding</dt><dd>Short loops while longer routes take shape</dd></div>
+              <div><dt>Reading</dt><dd><em>The Way of the Superior Man</em>, David Deida</dd></div>
             </dl>
           </div>
         </section>
@@ -50,9 +52,12 @@ export default function HomePage() {
             <Link className="text-link" href="/bucket">See the full Bucket List <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="ahead-list">
-            <Link className="ahead-item" href="/bucket#journeys"><span className="ahead-number">01</span><span className="ahead-copy"><strong>Ride the long way</strong><small>A multi-week solo route I am preparing for.</small></span><StatusMark status="In Progress" compact /></Link>
-            <Link className="ahead-item" href="/bucket#skills"><span className="ahead-number">02</span><span className="ahead-copy"><strong>Fly more, understand more</strong><small>Going deeper into aviation, in work and in curiosity.</small></span><StatusMark status="In Progress" compact /></Link>
-            <Link className="ahead-item" href="/bucket#long-term"><span className="ahead-number">03</span><span className="ahead-copy"><strong>Write the story properly</strong><small>Turn these notes into something longer.</small></span><StatusMark status="To Do" compact /></Link>
+            <Link className="ahead-item" href="/bucket#journeys"><span className="ahead-number">01</span><span className="ahead-copy"><strong>Growing Up</strong><small>a little each time.</small></span><StatusMark status="In Progress" compact /></Link>
+            <Link className="ahead-item" href="/bucket#skills"><span className="ahead-number">02</span><span className="ahead-copy"><strong>Make new experiences, new people</strong><small>maybe find the one who's gonna stay together along the way.</small></span><StatusMark status="In Progress" compact /></Link>
+            <Link className="ahead-item" href="/bucket#long-term"><span className="ahead-number">03</span><span className="ahead-copy"><strong>Learn more about the nature on the roads.</strong><small>one partner here as well, who can guide and fund the journey.</small></span><StatusMark status="In Progress" compact /></Link>
+          </div>
+          <div className="ahead-heading">
+            <div><p>which phase will you fit-in?</p></div>
           </div>
         </section>
 
@@ -69,9 +74,9 @@ export default function HomePage() {
             <p className="door-copy">A private archive of things I want to remember, argue with, or simply put down in words.</p>
             <Link className="text-link" href="/notes">Open the archive <span aria-hidden="true">↗</span></Link>
           </article>
-          <Link className="fixation-door" href="/things#old-aircraft-manuals">
+          <Link className="fixation-door" href="/things#the-upcoming-ride">
             <div className="module-label"><span>05</span> Current fixation</div>
-            <div className="fixation-content"><div className="fixation-image"><Image src="/images/aviation.png" alt="A close view of a vintage aircraft in a hangar" fill sizes="160px" /></div><div><h2>Old aircraft manuals.</h2><p>Their calm, precise, slightly stubborn prose.</p><span className="text-link">In Things I Love <span aria-hidden="true">↗</span></span></div></div>
+            <div className="fixation-content"><div className="fixation-image"><Image src="/images/bike-poster.jpg" alt="A close view of a vintage aircraft in a hangar" fill sizes="160px" /></div><div><h2>A solo ride.</h2><p>Cochin to Goa along the coast, taking the long way around and stopping wherever the road feels worth it. <br/> Western Ghats, hairpins, forests, and sleepy coffee towns all the way back to the sea.</p><span className="text-link">In Things I Love <span aria-hidden="true">↗</span></span></div></div>
           </Link>
         </section>
       </div>
