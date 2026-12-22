@@ -295,8 +295,20 @@ export const storyChapters = [
   },
 
   {
-    id: "fascinations",
+    id: "unplanned-south",
     number: "05",
+    title: "Unplanned South",
+    intro: "Fourteen days, one motorcycle, and a direction instead of an itinerary.",
+    image: "/images/ns200.jpg",
+    alt: "Crouching beside a black motorcycle on a highway shoulder under a wide summer sky",
+    caption: "Helmet on, tank full, nothing booked.",
+    layout: "chapter-us",
+    body: "The plan, such as it is: ride out of Cochin and keep north along the coast toward Goa, stopping wherever the road feels worth stopping for. Then turn around and come home on the other side of the Western Ghats — hairpins, forests and sleepy little towns — with a few slow days in Bangalore in between. No elaborate itinerary, no rush to get anywhere. Just me, the bike, and fourteen days of finding out what lies around the next bend."
+  },
+
+  {
+    id: "fascinations",
+    number: "06",
     title: "Fascinations",
     intro: "An ever-growing list of things I want to see, do, experience and perhaps get into trouble with.",
     image: "/images/fascinations.jpeg",
@@ -308,6 +320,57 @@ export const storyChapters = [
 
 ]
 
+
+export const tripLegs = [
+  {
+    id: "cochin",
+    number: "01",
+    label: "Cochin — the start",
+    title: "Cochin, before leaving",
+    places: "Cochin, Kerala",
+    plan: "The starting line: fuel up, strap the bag to the back, and get out of the city before the heat catches up.",
+  },
+  {
+    id: "coast",
+    number: "02",
+    label: "Coast road north",
+    title: "The coast road north",
+    places: "Kerala coast · Karnataka coast",
+    plan: "Coastal roads heading north toward Goa, chasing sunsets and stopping wherever the road feels worth stopping for.",
+  },
+  {
+    id: "goa",
+    number: "03",
+    label: "Goa",
+    title: "Goa, the turnaround",
+    places: "Goa",
+    plan: "The far point of the ride. No fixed list — the sea, the bike, and whatever the afternoon brings.",
+  },
+  {
+    id: "ghats",
+    number: "04",
+    label: "Over the Ghats",
+    title: "Back over the Western Ghats",
+    places: "Western Ghats",
+    plan: "The return leg on the other side of the mountains: winding roads, forests and little towns.",
+  },
+  {
+    id: "bangalore",
+    number: "05",
+    label: "Bangalore",
+    title: "A few days in Bangalore",
+    places: "Bangalore, Karnataka",
+    plan: "A pause in the city before the last stretch home.",
+  },
+  {
+    id: "return",
+    number: "06",
+    label: "Back to Cochin",
+    title: "Home to Cochin",
+    places: "Cochin, Kerala",
+    plan: "The loop closes where it opened, ending with a lazy weekend.",
+  },
+]
 
 export const bucketSections = [
   {
